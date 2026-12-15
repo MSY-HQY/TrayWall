@@ -4,6 +4,8 @@
 
 <p align="center">壁纸轮播 + 动态壁纸 + 任务栏外观，三件事合在一个托盘小工具里</p>
 
+<p align="center"><b>简体中文</b> | <a href="README_EN.md">English</a></p>
+
 常驻系统托盘，不联网、不装驱动、不改系统设置，所有设置都写在它自己的配置里。主程序 218 KB，另带一个专门渲染视频的进程。
 
 <h2 align="center">下载</h2>
@@ -114,6 +116,10 @@
 <h2 align="center">源码</h2>
 
 https://github.com/MSY-HQY/TrayWall-src
+
+<h2 align="center">开发初衷</h2>
+
+因为商业化壁纸软件捆绑的生态太庞大、后台还有流氓捆绑，也因为 Windows 系统自带的壁纸轮播太糟糕。
 
 <h2 align="center">致谢</h2>
 
