@@ -10,8 +10,6 @@
 
 <h2 align="center">下载</h2>
 
-免安装版，解压后双击 `TrayWall.exe` 就能用。
-
 - 安装包（GitHub）：https://github.com/MSY-HQY/TrayWall/releases/download/v1.0.2/TrayWall_1.0.2_Setup.exe
   （仓库首页右边栏点 **Releases** 也能找到；点绿色 Code → Download ZIP 下载的是仓库里的文档和截图，不含安装包）
 - 夸克网盘：https://pan.quark.cn/s/241268d8fc0d

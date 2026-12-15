@@ -10,8 +10,6 @@ It lives in the system tray. No network, no drivers, no changes to system settin
 
 <h2 align="center">Download</h2>
 
-Portable build: unzip and double-click `TrayWall.exe`.
-
 - Installer (GitHub): https://github.com/MSY-HQY/TrayWall/releases/download/v1.0.2/TrayWall_1.0.2_Setup.exe
   (You can also find it under **Releases** in the sidebar. Note that the green Code → Download ZIP gives you the docs and screenshots in this repo, not the installer.)
 - Quark drive: https://pan.quark.cn/s/241268d8fc0d
