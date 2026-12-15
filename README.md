@@ -6,7 +6,29 @@
 
 ## 演示
 
-[demo.mp4](demo.mp4) — 10 秒录屏，3070×1918。
+![演示](demo.gif)
+
+完整版：[demo.mp4](demo.mp4)
+
+## 截图
+
+**托盘菜单**
+
+<img src="screenshots/menu.png" width="340">
+
+**任务栏主题色面板**
+
+<img src="screenshots/theme-color.png" width="420">
+
+**任务栏四档外观**（还原 / 不透明 / 透明 / 亚克力）
+
+<img src="screenshots/taskbar-default.png" width="640">
+
+<img src="screenshots/taskbar-opaque.png" width="640">
+
+<img src="screenshots/taskbar-clear.png" width="640">
+
+<img src="screenshots/taskbar-acrylic.png" width="640">
 
 ## 它能做什么
 
