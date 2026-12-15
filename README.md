@@ -125,6 +125,8 @@ https://github.com/MSY-HQY/TrayWall-src
 
 <h2 align="center">许可</h2>
 
+版权 © 2026 **MSY-HQY**（MarkSimon）与 **HQY-MSY**（HaiQinYan）共同所有。
+
 GPL-3.0，见 [LICENSE](LICENSE)。
 
 渲染进程用到的 libmpv 是 LGPL 许可，文本在 `第三方许可/` 里。
