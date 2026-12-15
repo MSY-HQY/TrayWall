@@ -72,6 +72,10 @@
 
 https://github.com/MSY-HQY/TrayWall-src
 
+## 致谢
+
+- **HQY-MSY**（HaiQinYan）——共创作者。
+
 ## 许可
 
 GPL-3.0，见 [LICENSE](LICENSE)。
