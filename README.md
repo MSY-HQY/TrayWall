@@ -4,6 +4,15 @@
 
 常驻系统托盘，不联网、不装驱动、不改系统设置，所有设置都写在它自己的配置里。主程序 218 KB，另带一个专门渲染视频的进程。
 
+## 下载
+
+免安装版，解压后双击 `TrayWall.exe` 就能用。
+
+- 夸克网盘：https://pan.quark.cn/s/241268d8fc0d
+- 百度网盘：https://pan.baidu.com/s/1fek4lFHaBlT1gpt6H8IN6Q?pwd=Tray （提取码：`Tray`）
+
+网盘里是按版本放的文件夹，以后更新会直接往里加新包，这两个链接不用换。链接失效请提 issue。
+
 ## 演示
 
 ![演示](demo.gif)
