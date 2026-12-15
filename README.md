@@ -21,23 +21,11 @@
 
 ## 截图
 
-**托盘菜单**
+<img src="screenshots/desktop-1.jpg" width="720">
 
-<img src="screenshots/menu.png" width="340">
+<img src="screenshots/desktop-2.jpg" width="720">
 
-**任务栏主题色面板**
-
-<img src="screenshots/theme-color.png" width="420">
-
-**任务栏四档外观**（还原 / 不透明 / 透明 / 亚克力）
-
-<img src="screenshots/taskbar-default.png" width="640">
-
-<img src="screenshots/taskbar-opaque.png" width="640">
-
-<img src="screenshots/taskbar-clear.png" width="640">
-
-<img src="screenshots/taskbar-acrylic.png" width="640">
+<img src="screenshots/desktop-3.jpg" width="720">
 
 ## 它能做什么
 
