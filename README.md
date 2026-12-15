@@ -8,6 +8,7 @@
 
 免安装版，解压后双击 `TrayWall.exe` 就能用。
 
+- 安装包（GitHub）：https://github.com/MSY-HQY/TrayWall/releases/tag/v1.0
 - 夸克网盘：https://pan.quark.cn/s/241268d8fc0d
 - 百度网盘：https://pan.baidu.com/s/1fek4lFHaBlT1gpt6H8IN6Q?pwd=Tray （提取码：`Tray`）
 
