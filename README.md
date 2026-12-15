@@ -8,7 +8,7 @@
 
 免安装版，解压后双击 `TrayWall.exe` 就能用。
 
-- 安装包（GitHub）：https://github.com/MSY-HQY/TrayWall/releases/download/v1.0/TrayWall_1.0_Setup.exe
+- 安装包（GitHub）：https://github.com/MSY-HQY/TrayWall/releases/download/v1.0.1/TrayWall_1.0.1_Setup.exe
   （仓库首页右边栏点 **Releases** 也能找到；点绿色 Code → Download ZIP 下载的是仓库里的文档和截图，不含安装包）
 - 夸克网盘：https://pan.quark.cn/s/241268d8fc0d
 - 百度网盘：https://pan.baidu.com/s/1fek4lFHaBlT1gpt6H8IN6Q?pwd=Tray （提取码：`Tray`）
@@ -103,6 +103,8 @@
 
 - 程序没签名
 - 任务栏外观靠把一小段自己的代码注入资源管理器实现，换 Windows 大版本可能失效；个别杀软会拦
+- 退出后这段注入代码还留在资源管理器里（每 0.5 秒读一次样式文件），程序退出时已把样式写成还原档，任务栏会恢复正常；想彻底清掉要重启资源管理器或注销一次
+- 多显示器只认主屏：副屏上的全屏窗口不会触发智能暂停，副屏的壁纸切换也是硬跳
 - 动态壁纸会增加显卡和电池负担，插着电用更合适
 - 智能暂停的锁屏判断靠系统事件，程序启动时屏幕已经锁着的话那一条不算
 
