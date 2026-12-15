@@ -10,7 +10,7 @@
 
 免安装版，解压后双击 `TrayWall.exe` 就能用。
 
-- 安装包（GitHub）：https://github.com/MSY-HQY/TrayWall/releases/download/v1.0.1/TrayWall_1.0.1_Setup.exe
+- 安装包（GitHub）：https://github.com/MSY-HQY/TrayWall/releases/download/v1.0.2/TrayWall_1.0.2_Setup.exe
   （仓库首页右边栏点 **Releases** 也能找到；点绿色 Code → Download ZIP 下载的是仓库里的文档和截图，不含安装包）
 - 夸克网盘：https://pan.quark.cn/s/241268d8fc0d
 - 百度网盘：https://pan.baidu.com/s/1fek4lFHaBlT1gpt6H8IN6Q?pwd=Tray （提取码：`Tray`）
@@ -19,7 +19,7 @@
 
 <h2 align="center">安装</h2>
 
-用安装包（`TrayWall_1.0_Setup.exe`）的话一路下一步就行：
+用安装包（`TrayWall_1.0.2_Setup.exe`）的话一路下一步就行：
 
 - 第一页选语言，中文和英文都在
 - 装到当前用户目录，不用管理员权限
