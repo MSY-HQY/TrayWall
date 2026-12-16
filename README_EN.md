@@ -32,17 +32,17 @@ Don't want to install? Use the portable build: unzip anywhere, double-click `Tra
 
 <h2 align="center">Demo</h2>
 
-![Demo](demo.gif)
+<p align="center"><img src="demo.gif" width="720"></p>
 
-Full version: [demo.mp4](demo.mp4)
+<p align="center">Full version: <a href="demo.mp4">demo.mp4</a></p>
 
 <h2 align="center">Screenshots</h2>
 
-<img src="screenshots/desktop-1.jpg" width="720">
+<p align="center"><img src="screenshots/desktop-1.jpg" width="720"></p>
 
-<img src="screenshots/desktop-2.jpg" width="720">
+<p align="center"><img src="screenshots/desktop-2.jpg" width="720"></p>
 
-<img src="screenshots/desktop-3.jpg" width="720">
+<p align="center"><img src="screenshots/desktop-3.jpg" width="720"></p>
 
 <h2 align="center">What it does</h2>
 

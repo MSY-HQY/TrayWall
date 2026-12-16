@@ -32,17 +32,17 @@
 
 <h2 align="center">演示</h2>
 
-![演示](demo.gif)
+<p align="center"><img src="demo.gif" width="720"></p>
 
-完整版：[demo.mp4](demo.mp4)
+<p align="center">完整版：<a href="demo.mp4">demo.mp4</a></p>
 
 <h2 align="center">截图</h2>
 
-<img src="screenshots/desktop-1.jpg" width="720">
+<p align="center"><img src="screenshots/desktop-1.jpg" width="720"></p>
 
-<img src="screenshots/desktop-2.jpg" width="720">
+<p align="center"><img src="screenshots/desktop-2.jpg" width="720"></p>
 
-<img src="screenshots/desktop-3.jpg" width="720">
+<p align="center"><img src="screenshots/desktop-3.jpg" width="720"></p>
 
 <h2 align="center">它能做什么</h2>
 
