@@ -10,7 +10,7 @@ It lives in the system tray. No network, no drivers, no changes to system settin
 
 <h2 align="center">Download</h2>
 
-- Installer (GitHub): https://github.com/MSY-HQY/TrayWall/releases/download/v1.0.2/TrayWall_1.0.2_Setup.exe
+- Installer (GitHub): https://github.com/MSY-HQY/TrayWall/releases/download/v1.0.3/TrayWall_1.0.3_Setup.exe
   (You can also find it under **Releases** in the sidebar. Note that the green Code → Download ZIP gives you the docs and screenshots in this repo, not the installer.)
 - Quark drive: https://pan.quark.cn/s/241268d8fc0d
 - Baidu drive: https://pan.baidu.com/s/1fek4lFHaBlT1gpt6H8IN6Q?pwd=Tray (code: `Tray`)
@@ -19,7 +19,7 @@ The drives hold one folder per version and new builds get added to it, so these 
 
 <h2 align="center">Install</h2>
 
-With the installer (`TrayWall_1.0.2_Setup.exe`) just click through:
+With the installer (`TrayWall_1.0.3_Setup.exe`) just click through:
 
 - The first page asks for a language — Chinese and English are both there
 - It installs into the current user's directory, no admin rights needed
